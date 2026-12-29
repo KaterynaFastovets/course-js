@@ -369,6 +369,49 @@ body {
   height: 100%;
   object-fit: cover;
 }
+/* home work 15 Task4 */
+.task4__item {
+  max-width: 700px;
+  aspect-ratio: 1;
+  background-color: var(--text-muted);
+}
+.task4__img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* home work 18  */
+/* task 1  */
+#btn{
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+#btnSum,
+#btnDif,
+#btnMult,
+#btnDivid {
+  border-radius: 5px;
+  text-align: center;
+  padding: 5px 20px;
+}
+/* task 4 */
+.desireTask4 {
+  display: flex;
+  max-width: 700px;
+  justify-content: center;
+  background-color: var(--bg);
+  border: 1px solid rgba(247, 223, 30, 0.25);
+  box-shadow:
+    0 0 3px rgba(247, 223, 30, 0.45),
+    0 0 5px rgba(247, 223, 30, 0.25),
+    0 0 5px rgba(247, 223, 30, 0.06);
+  padding: 15px 20px;
+  border-radius: 10px;
+  color: var(--js-yellow);
+}
 
 @keyframes color-change-2 {
   0% {
